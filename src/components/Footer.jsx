@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom'
 import { company, coreServices, maintenanceServices } from '../data/site'
+import { projects } from '../data/projects'
 import SocialLinks from './SocialLinks'
 import { PATHS } from '../routes/paths'
 import ArrowMark from './ArrowMark'
 
 const company_links = [
   ['About', PATHS.about],
+  ['Projects', PATHS.projects],
   ['Methodology', PATHS.methodology],
   ['Engagement Models', PATHS.engagement],
   ['Quality & HSE', PATHS.quality],
@@ -16,7 +18,7 @@ export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-charcoal-900 pt-20 text-white/70">
       <ArrowMark className="absolute -right-16 -top-10 h-80 w-80 text-gold/10" />
-      <div className="relative mx-auto grid Resizer gap-12 px-6 pb-14 md:grid-cols-2 lg:grid-cols-4">
+      <div className="relative mx-auto grid Resizer gap-12 px-6 pb-14 md:grid-cols-2 lg:grid-cols-5">
         <div>
           <span className="inline-block rounded-xl bg-white px-4 py-3">
             <img src="/logo.png" alt="TOP-STEA" className="h-10 w-auto" />
@@ -66,6 +68,39 @@ export default function Footer() {
             <li>
               <Link to={PATHS.maintenance} className="inline-block font-semibold text-gold-300 transition hover:translate-x-1.5 hover:text-white">
                 All maintenance services →
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="mb-5 font-display font-bold uppercase tracking-wider text-white">Projects</h4>
+          <ul className="space-y-3 text-sm">
+            <li>
+              <Link to={PATHS.projects} className="inline-block transition hover:translate-x-1.5 hover:text-gold-300">
+                All Projects ({projects.length})
+              </Link>
+            </li>
+            <li>
+              <Link to={`${PATHS.projects}?type=installation`} className="inline-block transition hover:translate-x-1.5 hover:text-gold-300">
+                Installation Projects
+              </Link>
+            </li>
+            <li>
+              <Link to={`${PATHS.projects}?type=fm`} className="inline-block transition hover:translate-x-1.5 hover:text-gold-300">
+                Facility Management
+              </Link>
+            </li>
+            {projects.slice(0, 5).map((p) => (
+              <li key={p.slug}>
+                <Link to={PATHS.project(p.slug)} className="inline-block transition hover:translate-x-1.5 hover:text-gold-300">
+                  {p.title}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link to={PATHS.projects} className="inline-block font-semibold text-gold-300 transition hover:translate-x-1.5 hover:text-white">
+                View all projects →
               </Link>
             </li>
           </ul>

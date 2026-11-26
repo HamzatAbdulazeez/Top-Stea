@@ -153,6 +153,15 @@ export const nav = [
   { label: 'Home', to: PATHS.home, end: true },
   { label: 'About', to: PATHS.about },
   { label: 'Services', to: PATHS.services, children: true },
+  {
+    label: 'Projects',
+    to: PATHS.projects,
+    links: [
+      { label: 'All Projects', to: PATHS.projects },
+      { label: 'Installation Projects', to: `${PATHS.projects}?type=installation` },
+      { label: 'Facility Management', to: `${PATHS.projects}?type=fm` },
+    ],
+  },
   { label: 'Methodology', to: PATHS.methodology },
   { label: 'Engagement', to: PATHS.engagement },
   { label: 'Quality & HSE', to: PATHS.quality },

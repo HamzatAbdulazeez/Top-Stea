@@ -10,5 +10,7 @@ export const PATHS = {
   methodology: '/methodology',
   engagement: '/engagement',
   quality: '/quality-hse',
+  projects: '/projects',
+  project: (slug) => `/projects/${slug}`,
   contact: '/contact',
 }

@@ -28,7 +28,9 @@ export default function Header() {
   // mobile accordions
   const [mServices, setMServices] = useState(false)
   const [mCat, setMCat] = useState(null)
-  const { pathname } = useLocation()
+  const [pMenu, setPMenu] = useState(false)
+  const [mProjects, setMProjects] = useState(false)
+  const { pathname, search } = useLocation()
 
   useEffect(() => {
     const onScroll = () => {
@@ -47,7 +49,9 @@ export default function Header() {
     setCat(null)
     setMServices(false)
     setMCat(null)
-  }, [pathname])
+    setPMenu(false)
+    setMProjects(false)
+  }, [pathname, search])
 
   useEffect(() => {
     document.body.style.overflow = drawer ? 'hidden' : ''
@@ -79,9 +83,25 @@ export default function Header() {
             <img src="https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794979858/Top-Stea-images/TOP-STEA_logo_izekrl.png" draggable={false} alt="TOP-STEA" className={`w-auto transition-all duration-300 ${scrolled ? 'h-9' : 'h-11'}`} />
           </Link>
 
-          <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
+          <nav className="hidden items-center gap-1 xl:flex" aria-label="Main">
             {nav.map((item) =>
-              item.children ? (
+              item.links ? (
+                <div key={item.label} className="relative" onMouseEnter={() => setPMenu(true)} onMouseLeave={() => setPMenu(false)}>
+                  <NavLink to={item.to} onFocus={() => setPMenu(true)} className={(s) => `${navClass(s)} flex items-center gap-1.5`}>
+                    {item.label}
+                    <Chevron open={pMenu} className="h-3 w-3 text-gold" />
+                  </NavLink>
+                  <div className={`absolute left-0 top-full z-50 w-64 pt-3 transition-all duration-300 ${pMenu ? 'visible translate-y-0 opacity-100' : 'invisible translate-y-2 opacity-0'}`}>
+                    <div className="rounded-2xl border-t-4 border-gold bg-white p-3 shadow-2xl">
+                      {item.links.map((l) => (
+                        <Link key={l.to} to={l.to} onClick={() => setPMenu(false)} className="block rounded-lg px-4 py-2.5 text-sm font-semibold text-charcoal transition hover:translate-x-1 hover:bg-gold-50 hover:text-gold">
+                          {l.label}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ) : item.children ? (
                 <div
                   key={item.label}
                   className="relative"
@@ -168,7 +188,7 @@ export default function Header() {
           </nav>
 
           <button
-            className="grid h-11 w-11 place-items-center rounded-xl bg-gold-50 lg:hidden"
+            className="grid h-11 w-11 place-items-center rounded-xl bg-gold-50 xl:hidden"
             onClick={() => setDrawer(true)}
             aria-label="Open menu"
           >
@@ -183,13 +203,13 @@ export default function Header() {
 
       {/* mobile drawer */}
       <div
-        className={`fixed inset-0 z-[60] bg-charcoal/60 backdrop-blur-sm transition-opacity duration-300 lg:hidden ${
+        className={`fixed inset-0 z-[60] bg-charcoal/60 backdrop-blur-sm transition-opacity duration-300 xl:hidden ${
           drawer ? 'opacity-100' : 'pointer-events-none opacity-0'
         }`}
         onClick={() => setDrawer(false)}
       />
       <aside
-        className={`fixed right-0 top-0 z-[70] h-full w-[85%] max-w-sm overflow-y-auto bg-charcoal p-6 transition-transform duration-500 lg:hidden ${
+        className={`fixed right-0 top-0 z-[70] h-full w-[85%] max-w-sm overflow-y-auto bg-charcoal p-6 transition-transform duration-500 xl:hidden ${
           drawer ? 'translate-x-0' : 'translate-x-full'
         }`}
       >
@@ -219,7 +239,23 @@ export default function Header() {
                     <Chevron open={mServices} />
                   </button>
                 )}
+                {item.links && (
+                  <button onClick={() => setMProjects((s) => !s)} className="p-3 text-white" aria-label="Toggle projects">
+                    <Chevron open={mProjects} />
+                  </button>
+                )}
               </div>
+              {item.links && (
+                <ul className={`overflow-hidden border-l border-gold/50 pl-3 transition-all duration-500 ${mProjects ? 'max-h-60 pb-3' : 'max-h-0'}`}>
+                  {item.links.map((l) => (
+                    <li key={l.to}>
+                      <Link to={l.to} className="block py-2 text-sm text-white/80">
+                        {l.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
               {item.children && (
                 <ul className={`overflow-hidden pl-3 transition-all duration-500 ${mServices ? 'max-h-[900px] pb-3' : 'max-h-0'}`}>
                   {serviceCategories.map((c) => (
