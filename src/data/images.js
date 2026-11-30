@@ -42,13 +42,6 @@ export const IMAGES = {
   housekeeping: 'https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794983357/Top-Stea-images/Picture9_t95pjd.png',
 }
 
-// ---------------------------------------------------------------------------
-// SERVICE IMAGES
-// Each service page shows: a main image (IMAGES.mechanical, etc. above), one picture on top of
-// every group card (GROUP_IMAGES) and a photo gallery (SERVICE_GALLERY).
-// Paste a Cloudinary public ID or a full https:// URL for each slot. Empty or missing = gold placeholder.
-// Keys are the service slugs. Add or remove gallery photos freely (4 to 7 looks best).
-// ---------------------------------------------------------------------------
 export const GROUP_IMAGES = {
   mechanical: ['https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794982889/Top-Stea-images/2149250243-1920x1200-1_mh3sgk.jpg', 'https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794982890/Top-Stea-images/Plant2_js7hva.jpg', 'https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794983354/Top-Stea-images/Picture3_rye5b1.png'],
   electrical: ['https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794983354/Top-Stea-images/Picture3_rye5b1.png', 'https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794983358/Top-Stea-images/Picture10_gxsjep.png', 'https://res.cloudinary.com/ddj0k8gdw/image/upload/v1794983357/Top-Stea-images/Picture8_t26ubp.png'],
@@ -125,7 +118,6 @@ export const PROJECT_IMAGES = {
 
 // Extra photos per project (slug -> [ids or URLs]). A gallery appears on the project page when filled.
 export const PROJECT_GALLERY = {
-  // 'ikeja-manufacturing-factory': ['topstea/projects/ikeja-1', 'topstea/projects/ikeja-2'],
 }
 
 // make every project photo available as <CldImage name="project-<slug>" />
