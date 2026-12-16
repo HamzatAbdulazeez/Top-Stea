@@ -91,7 +91,7 @@ export default function MaintenanceDetail() {
                 ))}
                 <li>
                   <Link to={PATHS.construction} className="flex items-center justify-between border-t border-charcoal/10 px-6 py-4 text-sm font-semibold transition hover:bg-gold-50 hover:text-gold">
-                    Construction Services <span>→</span>
+                    MEP Installation Services <span>→</span>
                   </Link>
                 </li>
               </ul>

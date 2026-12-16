@@ -15,11 +15,11 @@ export default function Construction() {
   return (
     <>
       <PageHero
-        eyebrow="Services · Construction"
-        title="Construction Services"
+        eyebrow="Services · MEP Installations"
+        title="MEP Installation Services"
         text="Each discipline is supported by dedicated supervisory teams, skilled installation workforce, and structured quality and testing protocols."
         image="construction"
-        crumbs={[['Services', PATHS.services], ['Construction']]}
+        crumbs={[['Services', PATHS.services], ['MEP Installations']]}
       />
       <CoreServices eyebrow="Our disciplines" title="Mechanical, Electrical, Plumbing, Fire Protection & ELV" />
 
@@ -43,7 +43,7 @@ export default function Construction() {
       </section>
       <section className="bg-white py-24">
         <div className="mx-auto Resizer px-6">
-          <SectionHeading eyebrow="More construction services" title="Specialist services for every building" />
+          <SectionHeading eyebrow="More MEP installation services" title="Specialist services for every building" />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {extraServices.map((s, i) => (
               <Reveal key={s.slug} delay={(i % 3) * 100}>

@@ -4,6 +4,40 @@ import Header from '../components/Header'
 import Footer from '../components/Footer'
 import BackToTop from '../components/BackToTop'
 import WhatsAppButton from '../components/WhatsAppButton'
+import { services, maintenanceServices } from '../data/site'
+import { projects } from '../data/projects'
+
+const BRAND = 'TOP-STEA'
+const STATIC_TITLES = {
+  '/': 'TOP-STEA | MEPF beyond expectations',
+  '/about': 'About Us',
+  '/services': 'Services',
+  '/services/construction': 'MEP Installation Services',
+  '/services/maintenance': 'Maintenance Services',
+  '/projects': 'Projects',
+  '/methodology': 'Methodology',
+  '/engagement': 'Engagement Models',
+  '/quality-hse': 'QA/QC & HSE',
+  '/contact': 'Contact Us',
+}
+
+function titleFor(path) {
+  if (STATIC_TITLES[path]) return STATIC_TITLES[path]
+  const slug = path.split('/').pop()
+  if (path.startsWith('/services/construction/')) return services.find((s) => s.slug === slug)?.title
+  if (path.startsWith('/services/maintenance/')) return maintenanceServices.find((s) => s.slug === slug)?.title
+  if (path.startsWith('/projects/')) return projects.find((p) => p.slug === slug)?.title
+  return 'Page not found'
+}
+
+function PageTitle() {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    const t = titleFor(pathname.replace(/\/$/, '') || '/')
+    document.title = pathname === '/' ? STATIC_TITLES['/'] : `${t} | ${BRAND}`
+  }, [pathname])
+  return null
+}
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -26,6 +60,7 @@ export default function LandingLayout() {
   return (
     <>
       <ScrollToTop />
+      <PageTitle />
       <Header />
       <main id="main">
         <Suspense fallback={<Loader />}>

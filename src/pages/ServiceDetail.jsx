@@ -25,11 +25,11 @@ export default function ServiceDetail() {
   return (
     <>
       <PageHero
-        eyebrow="Construction service"
+        eyebrow="MEP installation service"
         title={s.title}
         text={s.intro || s.short}
         image={s.image}
-        crumbs={[['Services', PATHS.services], ['Construction', PATHS.construction], [s.title]]}
+        crumbs={[['Services', PATHS.services], ['MEP Installations', PATHS.construction], [s.title]]}
       />
 
       {/* intro: big image + summary */}

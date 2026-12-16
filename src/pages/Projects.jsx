@@ -5,7 +5,7 @@ import Reveal from '../components/Reveal'
 import SectionHeading from '../components/SectionHeading'
 import Counter from '../components/Counter'
 import CtaBand from '../sections/CtaBand'
-import { projects, projectTypes, projectStats, projectDisciplines, fmServices, projectNo } from '../data/projects'
+import { projects, projectTypes, projectStats, projectDisciplines, fmServices, projectNo, projectMeta, typeLabel } from '../data/projects'
 import { PATHS } from '../routes/paths'
 
 const tabs = [{ key: 'all', label: 'All projects' }, ...projectTypes.map((t) => ({ key: t.key, label: t.label }))]
@@ -19,9 +19,9 @@ export default function Projects() {
   return (
     <>
       <PageHero
-        eyebrow="Project portfolio · 2024 to 2026"
-        title="Twenty projects. Seven states. One partner."
-        text="Fifteen MEPF installation projects and five facility management engagements across factories, offices, shopping centres, hotels and residential estates in Nigeria."
+        eyebrow="Project portfolio"
+        title="Proven MEPF projects, delivered across the region"
+        text="Fifteen installation projects and five facility management contracts across seven Nigerian states, plus twenty-four selected projects from our company profile."
         image="construction"
         crumbs={[['Projects']]}
       />
@@ -29,9 +29,9 @@ export default function Projects() {
       {/* stats strip */}
       <section className="relative z-10 -mt-12 pb-4">
         <div className="mx-auto Resizer px-6">
-          <div className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl bg-charcoal/10 shadow-2xl lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl bg-charcoal/10 shadow-2xl lg:grid-cols-5">
             {projectStats.map((s) => (
-              <div key={s.label} className="bg-white px-6 py-8 text-center">
+              <div key={s.label} className="bg-white px-6 py-8 text-center last:col-span-2 lg:last:col-span-1">
                 <p className="font-display text-4xl font-extrabold text-gold md:text-5xl">
                   <Counter to={s.value} />
                 </p>
@@ -81,15 +81,16 @@ export default function Projects() {
                       {projectNo(p)}
                     </span>
                     <span className="absolute bottom-3 right-4 rounded-full bg-white/90 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-charcoal">
-                      {p.type === 'fm' ? 'Facility Mgmt' : 'Installation'}
+                      {p.type === 'fm' ? 'Facility Mgmt' : p.type === 'selected' ? 'Selected' : 'Installation'}
                     </span>
                   </div>
                   <div className="p-6">
                     <p className="font-display text-xs font-bold uppercase tracking-widest text-gold">
-                      {p.state} · {p.date}
+                      {projectMeta(p) || p.sector}
                     </p>
                     <h3 className="mt-2 font-display text-xl font-extrabold leading-snug text-charcoal">{p.title}</h3>
-                    <p className="mt-1 text-sm text-charcoal/60">{p.place}</p>
+                    {p.type !== 'selected' && <p className="mt-1 text-sm text-charcoal/60">{p.place}</p>}
+                    {p.type === 'selected' && <p className="mt-1 text-sm text-charcoal/60">{p.disciplines}</p>}
                     {p.contract && (
                       <span className="mt-4 inline-block rounded-full bg-gold-50 px-3 py-1 text-xs font-semibold text-gold-700">{p.contract}</span>
                     )}

@@ -21,11 +21,17 @@ Until then every picture shows a gold placeholder (in dev it prints the public I
 gold `#B88F50`, charcoal `#373435` (see `tailwind.config.js`).
 
 ## To fill in
-- Email / phone / address in `src/data/site.js` (`company`) - not in the document, so left blank.
-- Contact form submit handler in `src/components/ContactForm.jsx` (TODO).
+- Contact form: set `VITE_FORM_ENDPOINT` in `.env` (Formspree, Getform or your API). Without it the form opens WhatsApp with the message prefilled.
+- Social links in `company.socials` (`src/data/site.js`) are placeholders until confirmed.
 
 ## Services menu
-Services -> **Construction** (click to open its pages: Mechanical, Electrical, Plumbing, Fire Protection, ELV) and **Maintenance** (House Keeping Services).
+Services -> **MEP Installations** (15 services) and **Maintenance** (11 services).
+
+## Projects
+`src/data/projects.js` holds all 44 projects (installation, facility management, selected). Photos: `PROJECT_IMAGES` and `PROJECT_GALLERY` in `src/data/images.js`. Pages: `/projects`, `/projects/:slug`.
+
+## Deploying
+`npm run build` then upload `dist/`. `public/_redirects` (Netlify) and `vercel.json` make deep links like `/projects/...` work on refresh. `public/sitemap.xml` lists every page: regenerate it when you add services or projects.
 - URLs: `/services`, `/services/construction`, `/services/construction/:slug`, `/services/maintenance`, `/services/maintenance/:slug`
 - Add a maintenance service: copy the House Keeping entry in `maintenanceServices` (`src/data/site.js`). It appears in the menu, the Maintenance page, the sidebar and the footer automatically.
 

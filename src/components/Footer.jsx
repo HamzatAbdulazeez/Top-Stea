@@ -10,7 +10,7 @@ const company_links = [
   ['Projects', PATHS.projects],
   ['Methodology', PATHS.methodology],
   ['Engagement Models', PATHS.engagement],
-  ['Quality & HSE', PATHS.quality],
+  ['QA/QC & HSE', PATHS.quality],
   ['Contact', PATHS.contact],
 ]
 
@@ -55,7 +55,7 @@ export default function Footer() {
             ))}
             <li>
               <Link to={PATHS.construction} className="inline-block font-semibold text-gold-300 transition hover:translate-x-1.5 hover:text-white">
-                All construction services →
+                All MEP installation services →
               </Link>
             </li>
             {maintenanceServices.slice(0, 4).map((s) => (
@@ -89,6 +89,11 @@ export default function Footer() {
             <li>
               <Link to={`${PATHS.projects}?type=fm`} className="inline-block transition hover:translate-x-1.5 hover:text-gold-300">
                 Facility Management
+              </Link>
+            </li>
+            <li>
+              <Link to={`${PATHS.projects}?type=selected`} className="inline-block transition hover:translate-x-1.5 hover:text-gold-300">
+                Selected Projects
               </Link>
             </li>
             {projects.slice(0, 5).map((p) => (

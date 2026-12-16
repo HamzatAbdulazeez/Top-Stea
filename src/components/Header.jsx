@@ -4,7 +4,7 @@ import { nav, serviceCategories } from '../data/site'
 import { PATHS } from '../routes/paths'
 
 const linkBase =
-  "relative block px-3 py-2 font-display text-[13px] font-semibold uppercase tracking-wide transition-colors after:absolute after:inset-x-3 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-gold hover:after:scale-x-100"
+  "relative block whitespace-nowrap px-3 py-2 font-display text-[13px] font-semibold uppercase tracking-wide transition-colors after:absolute after:inset-x-3 after:-bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:text-gold hover:after:scale-x-100"
 
 function Chevron({ open = false, right = false, className = 'h-3 w-3' }) {
   return (

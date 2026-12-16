@@ -12,13 +12,13 @@ export default function Services() {
       <PageHero
         eyebrow="What we do"
         title="Our Services"
-        text="Two service lines under one accountable team: Construction and Maintenance."
+        text="Two service lines under one accountable team: MEP Installations and Maintenance."
         image="services"
         crumbs={[['Services']]}
       />
       <section className="bg-white py-24">
         <div className="mx-auto Resizer px-6">
-          <SectionHeading eyebrow="Choose a service line" title="Construction & Maintenance" />
+          <SectionHeading eyebrow="Choose a service line" title="MEP Installations & Maintenance" />
           <div className="grid gap-8 md:grid-cols-2">
             {serviceCategories.map((c, i) => (
               <Reveal key={c.slug} delay={i * 150} from={i ? 'right' : 'left'}>

@@ -10,13 +10,14 @@
 export const projectTypes = [
   { key: 'installation', label: 'Installation Projects', short: 'Installation', text: 'MEPF installation across factories, offices, shopping centres, hotels and residential estates.' },
   { key: 'fm', label: 'Facility Management', short: 'Facility Management', text: 'Ongoing maintenance, emergency response and compliance reporting for live facilities.' },
+  { key: 'selected', label: 'Selected Projects', short: 'Selected', text: 'More MEPF work from our company profile: residential, hospitality, education, industrial and infrastructure projects.' },
 ]
 
 export const projectStats = [
   { value: 15, label: 'Installation projects' },
   { value: 5, label: 'Facility management contracts' },
-  { value: 7, label: 'States covered' },
-  { value: 4, label: 'MEPF disciplines' },
+  { value: 24, label: 'Selected projects' },
+  { value: 7, label: 'Nigerian states covered' },
 ]
 
 export const projectStates = ['Lagos', 'Ogun', 'Edo', 'Rivers', 'FCT', 'Kaduna', 'Kano']
@@ -281,7 +282,242 @@ export const projects = [
       'Work order management and tenant maintenance request coordination',
     ],
   },
+
+  // ------------------------------------------------------ SELECTED PROJECTS (company profile)
+  {
+    n: 21, slug: 'la-verticale-project', type: 'selected', place: '', title: 'La Verticale Project', sector: 'Buildings', disciplines: 'MEP',
+    overview: 'We carried out Mechanical, Electrical and Plumbing (MEP) installation works, delivering and implementing integrated engineering systems that keep the building running efficiently, reliably and seamlessly.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 22, slug: 'extension-of-palloti-hotel', type: 'selected', place: '', title: 'Extension of Palloti Hotel', sector: 'Hospitality', disciplines: 'MEP',
+    overview: 'We completed the installation of integrated mechanical, electrical and plumbing systems for the hotel extension, ensuring efficient, reliable and safe building operations.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 23, slug: 'residential-building', type: 'selected', place: '', title: 'Residential Building', sector: 'Residential', disciplines: 'MEP',
+    overview: 'High-quality Mechanical, Electrical and Plumbing (MEP) installation delivered with precision, professionalism and excellence, giving the building efficient and reliable systems.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 24, slug: 'elite-luxury-apartment', type: 'selected', place: '', title: 'Elite Luxury Apartment', sector: 'Residential', disciplines: 'MEP',
+    overview: 'Mechanical, Electrical and Plumbing (MEP) systems installation for the Elite Luxury Apartment, delivering efficient, reliable and high-quality building services that support modern residential living standards.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 25, slug: 'kigali-design-warehouse', type: 'selected', place: 'Kigali', title: 'Kigali Design Warehouse', sector: 'Industrial', disciplines: 'MEP design and coordination',
+    overview: 'The project involved the complete design and coordination of all mechanical, electrical and plumbing systems, to ensure efficiency, safety and reliability.',
+    services: [
+      'Design and coordination of mechanical systems',
+      'Design and coordination of electrical systems',
+      'Design and coordination of plumbing systems',
+    ],
+  },
+  {
+    n: 26, slug: 'residential-apartment-building', type: 'selected', place: '', title: 'Residential Apartment Building', sector: 'Residential', disciplines: 'MEP',
+    overview: 'We delivered detailed mechanical, electrical and plumbing system installations, ensuring compliance with modern engineering and construction standards while achieving efficient and reliable building operations.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 27, slug: 'panoramic-apartments', type: 'selected', place: '', title: 'Panoramic Apartments', sector: 'Residential', disciplines: 'MEP',
+    overview: 'We completed the full installation of the mechanical, electrical and plumbing systems, ensuring optimal performance, seamless system integration and efficient building operations.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 28, slug: 'mixed-use-buildings', type: 'selected', place: '', title: 'Mixed Use Buildings', sector: 'Mixed-use', disciplines: 'MEP',
+    overview: 'We delivered fully optimised MEP installation solutions engineered to enhance operational efficiency, system reliability and overall project excellence.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 29, slug: 'bugesera-residential-apartment', type: 'selected', place: 'Bugesera', title: 'Residential Apartment, Bugesera', sector: 'Residential', disciplines: 'MEP',
+    overview: 'We delivered professional MEP installation solutions, ensuring the project was efficiently executed, optimised for performance and fully compliant with industry standards.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 30, slug: 'commercial-building-project', type: 'selected', place: '', title: 'Commercial Building Project', sector: 'Commercial', disciplines: 'MEP and certification',
+    overview: 'We carried out MEP installation and certification works covering mechanical, electrical and plumbing systems, ensuring safety, operational efficiency and compliance with industry standards.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+      'Certification of the installed systems',
+    ],
+  },
+  {
+    n: 31, slug: 'kibeho-tea-factory', type: 'selected', place: 'Kibeho', title: 'Kibeho Tea Factory', sector: 'Industrial', disciplines: 'Electrical',
+    overview: 'Our team executed the complete electrical installation works for this facility, ensuring efficient power distribution, system reliability and compliance with engineering standards.',
+    services: [
+      'Complete electrical installation',
+      'Power distribution',
+      'Compliance with engineering standards',
+    ],
+  },
+  {
+    n: 32, slug: 'isibo-building-project', type: 'selected', place: 'Isibo', title: 'Isibo Building Project', sector: 'Buildings', disciplines: 'MEP',
+    overview: 'We delivered professional MEP installation solutions covering mechanical, electrical and plumbing systems, ensuring safety, operational efficiency and compliance with industry standards.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 33, slug: 'soeur-de-la-sainte-famille-de-bordeaux', type: 'selected', place: '', title: 'Soeur de la Sainte Famille de Bordeaux', sector: 'Education', disciplines: 'MEP',
+    overview: 'We executed the complete MEP installation works for this multi-storey facility with ample parking areas and a dynamic playground, delivering efficient, reliable building systems for safe, functional and comfortable spaces that support learning and recreation.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 34, slug: 'makuza-jmv-residential-apartment', type: 'selected', place: 'Kigali', title: 'Residential Apartment for Makuza JMV', sector: 'Residential', disciplines: 'MEP',
+    overview: 'Our team executed the complete Mechanical, Electrical and Plumbing (MEP) installation works for this residential building, ensuring efficient system integration, reliable performance and quality building services.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 35, slug: 'akwa-ibom-power-system-installation', type: 'selected', place: 'Akwa Ibom, Nigeria', title: 'Power System Installation Works', sector: 'Infrastructure', disciplines: 'LV/MV power systems',
+    overview: 'The project involved power system installation works for LV/MV lines in Akwa Ibom.',
+    services: [
+      'LV power line installation',
+      'MV power line installation',
+    ],
+  },
+  {
+    n: 36, slug: 'ruhango-rwamagana-multipurpose-buildings', type: 'selected', place: 'Ruhango and Rwamagana', title: 'Ruhango and Rwamagana Multipurpose Buildings', sector: 'Commercial', disciplines: 'MEP',
+    overview: 'We delivered comprehensive Mechanical, Electrical and Plumbing (MEP) installation works for two modern commercial buildings, providing energy-efficient, reliable and internationally compliant building systems.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+    ],
+  },
+  {
+    n: 37, slug: 'ircad-hospital-project', type: 'selected', place: '', title: 'IRCAD Hospital Project', sector: 'Healthcare', disciplines: 'IT and CCTV',
+    overview: 'IT and CCTV camera installation works for the IRCAD hospital project.',
+    services: [
+      'IT installation works',
+      'CCTV camera installation',
+    ],
+  },
+  {
+    n: 38, slug: 'myhill-ecolodge', type: 'selected', place: '', title: 'Myhill Ecolodge', sector: 'Hospitality', disciplines: 'MEP and low-current systems',
+    overview: 'We executed comprehensive MEP installation works, ensuring efficient, reliable and fully integrated building services across the lodge.',
+    services: [
+      'HVAC',
+      'Firefighting',
+      'Sewage systems and wastewater treatment plant (WWTP)',
+      'Electrical systems',
+      'CCTV surveillance and internet infrastructure',
+      'Low-current systems (data, CCTV and fire alarm)',
+      'Plumbing works',
+    ],
+  },
+  {
+    n: 39, slug: 'amarembo-touch-down-africa-hotel', type: 'selected', place: '', title: 'Amarembo by Touch Down Africa Hotel', sector: 'Hospitality', disciplines: 'Electrical',
+    overview: 'Electrical system supply and installation works for the hotel, covering medium and low current systems.',
+    services: [
+      'Electrical system supply and installation',
+      'Medium current systems',
+      'Low current systems',
+    ],
+  },
+  {
+    n: 40, slug: 'magerwa-lightning-protection', type: 'selected', place: '', title: 'Magerwa Ltd Project', sector: 'Logistics', disciplines: 'Lightning protection',
+    overview: 'Supply and installation of six lightning protection systems for Magerwa Ltd.',
+    services: [
+      'Supply of lightning protection systems',
+      'Installation of six lightning protection systems',
+    ],
+  },
+  {
+    n: 41, slug: 'kabeza-apartment', type: 'selected', place: 'Kabeza', title: 'Kabeza Apartment', sector: 'Residential', disciplines: 'MEP and green building',
+    overview: 'We delivered comprehensive MEP installation works in line with green building compliance requirements, ensuring energy efficiency, sustainable building performance and adherence to applicable environmental and engineering standards.',
+    services: [
+      'Mechanical systems installation',
+      'Electrical systems installation',
+      'Plumbing systems installation',
+      'Green building compliance',
+    ],
+  },
+  {
+    n: 42, slug: 'gasabo-kinyinya-school', type: 'selected', place: 'Gasabo, Kinyinya Sector', title: 'School Project, Gasabo (Kinyinya Sector)', sector: 'Education', disciplines: 'MEP and low-current systems',
+    overview: 'We executed comprehensive MEP installation works for the school project, ensuring safe, efficient and reliable building operations.',
+    services: [
+      'HVAC installation',
+      'Firefighting systems',
+      'Sewage systems and wastewater treatment plants (WWTP)',
+      'Electrical installations',
+      'CCTV surveillance',
+      'Internet and low-current infrastructure',
+      'Plumbing works',
+    ],
+  },
+  {
+    n: 43, slug: 'jali-estate-project', type: 'selected', place: '', title: 'Jali Estate Project', sector: 'Residential', disciplines: 'MEP design',
+    overview: 'MEP design for the estate, covering all building services from HVAC and fire fighting to sewage, electrical and low-current systems.',
+    services: [
+      'HVAC design',
+      'Fire fighting design',
+      'Sewage systems and WWTP design',
+      'Electrical systems design',
+      'CCTV camera design',
+      'Internet infrastructure design',
+    ],
+  },
+  {
+    n: 44, slug: 'tomato-paste-factory', type: 'selected', place: '', title: 'Tomato Paste Factory', sector: 'Industrial', disciplines: 'MEP and low-current systems',
+    overview: 'We executed comprehensive MEP installation works, ensuring efficient, safe and reliable building operations across the factory.',
+    services: [
+      'HVAC installation',
+      'Firefighting systems',
+      'Sewage systems and wastewater treatment plants (WWTP)',
+      'Electrical installations',
+      'CCTV surveillance',
+      'Internet and low-current infrastructure',
+      'Plumbing works',
+    ],
+  },
 ]
 
-export const projectNo = (p) => `Project ${String(p.n).padStart(2, '0')}`
+export const projectNo = (p) => (p.type === 'selected' ? p.sector : `Project ${String(p.n).padStart(2, '0')}`)
+// 'Lagos · June 2024' for portfolio projects, the place for selected ones
+export const projectMeta = (p) => [p.state || p.place, p.date].filter(Boolean).join(' · ')
+export const typeLabel = (p) => (p.type === 'fm' ? 'Facility Management' : p.type === 'selected' ? 'Selected Project' : 'Installation')
 export const projectsOfType = (t) => projects.filter((p) => p.type === t)

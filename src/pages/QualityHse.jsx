@@ -31,10 +31,10 @@ export default function QualityHse() {
     <>
       <PageHero
         eyebrow="Quality Assurance · Health, Safety & Environment"
-        title="Quality & HSE"
+        title="QA/QC & HSE"
         text="Acceleration without compromise: QA/QC and HSE built into every installation."
         image="quality"
-        crumbs={[['Quality & HSE']]}
+        crumbs={[['QA/QC & HSE']]}
       />
 
       {/* QA/QC */}

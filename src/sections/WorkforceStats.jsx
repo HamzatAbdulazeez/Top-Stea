@@ -24,12 +24,6 @@ export default function WorkforceStats() {
             </Reveal>
           ))}
         </div>
-        <Reveal delay={300}>
-          <p className="mx-auto mt-12 max-w-3xl rounded-2xl border border-gold/40 bg-gold/10 p-6 text-center text-sm leading-relaxed text-white/85">
-            <span className="font-display font-bold text-gold-300">Scalable workforce deployment: </span>
-            {workforce.scalableNote}
-          </p>
-        </Reveal>
       </div>
     </section>
   )

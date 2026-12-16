@@ -160,11 +160,12 @@ export const nav = [
       { label: 'All Projects', to: PATHS.projects },
       { label: 'Installation Projects', to: `${PATHS.projects}?type=installation` },
       { label: 'Facility Management', to: `${PATHS.projects}?type=fm` },
+      { label: 'Selected Projects', to: `${PATHS.projects}?type=selected` },
     ],
   },
   { label: 'Methodology', to: PATHS.methodology },
   { label: 'Engagement', to: PATHS.engagement },
-  { label: 'Quality & HSE', to: PATHS.quality },
+  { label: 'QA/QC & HSE', to: PATHS.quality },
 ]
 
 export const whoWeAre = [
@@ -200,15 +201,13 @@ export const disciplinesNote =
 
 export const workforce = {
   title: 'Our Multi-Disciplinary Workforce',
-  text: "TOP-STEA's technical capacity is structured around rapid mobilisation of multi-disciplinary MEPF manpower and experienced site-based supervision — scalable to match project size and programme demands.",
-  scalableNote:
-    'Manpower composition is adjusted according to work fronts, construction sequence, required productivity and project programme deploying incrementally rather than maintaining an unnecessarily large workforce from day one.',
+  text: "TOP-STEA's technical capacity is structured around rapid mobilisation of multi-disciplinary MEPF manpower and experienced site-based supervision, scalable to match project size and programme demands.",
   stats: [
     {
       value: 4,
       suffix: '',
       label: 'MEPF Disciplines',
-      text: 'Mechanical, Electrical, Plumbing and Fire Protection — all delivered under one structured team.',
+      text: 'Mechanical, Electrical, Plumbing and Fire Protection, all delivered under one structured team.',
     },
     {
       value: 10,
@@ -233,7 +232,7 @@ export const workforce = {
 
 export const fastTrack = {
   intro:
-    "Effective acceleration requires far more than simply increasing headcount. TOP-STEA's fast-track methodology combines structured planning, work-front coordination, material availability, supervision, productivity monitoring, quality control, and parallel execution — delivering measurable programme recovery.",
+    "Effective acceleration requires far more than simply increasing headcount. TOP-STEA's fast-track methodology combines structured planning, work-front coordination, material availability, supervision, productivity monitoring, quality control, and parallel execution, delivering measurable programme recovery.",
   principles: [
     {
       n: '01',
@@ -248,16 +247,16 @@ export const fastTrack = {
     {
       n: '03',
       title: 'Parallel Execution',
-      text: 'Deploy multi-disciplinary teams to simultaneous work fronts — HVAC, electrical, plumbing and fire protection working concurrently.',
+      text: 'Deploy multi-disciplinary teams to simultaneous work fronts: HVAC, electrical, plumbing and fire protection working concurrently.',
     },
     {
       n: '04',
       title: 'Productivity Monitoring',
-      text: 'Daily tracking of planned vs. actual output per work front — with rapid reallocation of manpower to underperforming zones.',
+      text: 'Daily tracking of planned vs. actual output per work front, with rapid reallocation of manpower to underperforming zones.',
     },
     {
       n: '05',
-      title: 'Quality & HSE Control',
+      title: 'QA/QC & HSE Control',
       text: 'Structured inspections, ITPs, toolbox talks and method statements ensure acceleration never compromises standards.',
     },
   ],
@@ -326,13 +325,13 @@ export const recovery = {
     },
     {
       title: 'Critical Activity Targeting',
-      text: "Recovery programme developed around the project's critical path — with specialist teams deployed to highest-impact activities first.",
+      text: "Recovery programme developed around the project's critical path, with specialist teams deployed to highest-impact activities first.",
     },
   ],
 }
 
 export const optionA = {
-  title: 'Option A — Day-Rate / Manpower Supply',
+  title: 'Option A: Day-Rate / Manpower Supply',
   text: 'Under the day-rate model, TOP-STEA supplies qualified MEPF personnel on agreed daily or monthly rates. The client or principal contractor retains overall project management while TOP-STEA provides structured technical manpower and supervision.',
   categories: [
     ['Management', 'Project/MEPF Manager'],
@@ -347,15 +346,15 @@ export const optionA = {
 }
 
 export const optionB = {
-  title: 'Option B — Project-Based / Lump-Sum',
-  text: 'Under the project-based model, TOP-STEA undertakes a defined MEPF installation scope for an agreed project value — providing a single accountable installation team from mobilisation through to final handover.',
+  title: 'Option B: Project-Based / Lump-Sum',
+  text: 'Under the project-based model, TOP-STEA undertakes a defined MEPF installation scope for an agreed project value, providing a single accountable installation team from mobilisation through to final handover.',
   steps: [
     { n: 1, title: 'Mobilisation', text: 'Personnel, supervision and site establishment' },
     { n: 2, title: 'Installation', text: 'MEPF and equipment installation across defined scope' },
     { n: 3, title: 'Testing', text: 'Pre-commissioning, commissioning support and snagging' },
     { n: 4, title: 'Handover', text: 'As-built documentation support and final close-out' },
   ],
-  note: 'The commercial proposal is developed from approved drawings, BOQ, specifications, programme, and clearly defined scope boundaries — with progress measured against agreed milestones or percentage completion.',
+  note: 'The commercial proposal is developed from approved drawings, BOQ, specifications, programme, and clearly defined scope boundaries, with progress measured against agreed milestones or percentage completion.',
 }
 
 export const atAGlance = [
@@ -384,7 +383,7 @@ export const atAGlance = [
 ]
 
 export const qa = {
-  title: 'QA/QC — Built Into Every Installation',
+  title: 'QA/QC: Built Into Every Installation',
   text: 'TOP-STEA implements project-specific QA/QC procedures to ensure all installations comply with approved drawings, project specifications, manufacturer requirements, applicable engineering standards, approved method statements, ITPs, and client requirements.',
   callout:
     'No concealed MEPF installation will be closed without the required inspection and written approval.',
@@ -403,8 +402,8 @@ export const qa = {
 }
 
 export const hse = {
-  title: 'HSE — Non-Negotiable at Every Level',
-  text: 'TOP-STEA considers health, safety and environment a fundamental component of MEPF installation — not an afterthought. Our objective is to ensure that acceleration of the programme never compromises safe working practices.',
+  title: 'HSE: Non-Negotiable at Every Level',
+  text: 'TOP-STEA considers health, safety and environment a fundamental component of MEPF installation, not an afterthought. Our objective is to ensure that acceleration of the programme never compromises safe working practices.',
   items: [
     {
       title: 'Pre-Work Briefings',
@@ -427,7 +426,7 @@ export const logistics = {
   items: [
     {
       title: 'Long-Lead Items',
-      text: 'Early identification and tracking of long-lead equipment and materials — aligned with the installation programme.',
+      text: 'Early identification and tracking of long-lead equipment and materials, aligned with the installation programme.',
     },
     {
       title: 'Site Storage & Access',
@@ -513,11 +512,11 @@ export const benefits = {
   items: [
     {
       title: 'Rapid Mobilisation',
-      text: 'Qualified MEPF teams deployed fast — supervisors first, full workforce second.',
+      text: 'Qualified MEPF teams deployed fast: supervisors first, full workforce second.',
     },
     {
       title: 'Multi-Disciplinary Capacity',
-      text: 'All four MEPF disciplines under one structured team — coordinated, supervised, accountable.',
+      text: 'All four MEPF disciplines under one structured team, coordinated, supervised, accountable.',
     },
     {
       title: 'Programme Flexibility',
@@ -525,7 +524,7 @@ export const benefits = {
     },
     {
       title: 'Quality-Focused Execution',
-      text: 'QA/QC, ITPs, and HSE protocols embedded throughout — acceleration without compromise.',
+      text: 'QA/QC, ITPs, and HSE protocols embedded throughout: acceleration without compromise.',
     },
   ],
 }
@@ -606,7 +605,7 @@ export const maintenanceServices = [...baseMaintenance, ...moreMaintenance]
 export const serviceCategories = [
   {
     slug: 'construction',
-    label: 'Construction',
+    label: 'MEP Installations',
     to: PATHS.construction,
     image: 'construction',
     text: 'MEPF installation, construction support, manpower supply and full project execution: Mechanical, Electrical, Plumbing, Fire Protection and ELV.',

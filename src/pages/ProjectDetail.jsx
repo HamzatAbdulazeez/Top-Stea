@@ -6,7 +6,7 @@ import Gallery from '../components/Gallery'
 import Reveal from '../components/Reveal'
 import SectionHeading from '../components/SectionHeading'
 import CtaBand from '../sections/CtaBand'
-import { projects, projectNo } from '../data/projects'
+import { projects, projectNo, projectMeta, typeLabel as typeOf } from '../data/projects'
 import { PROJECT_GALLERY } from '../data/images'
 import { PATHS } from '../routes/paths'
 
@@ -16,26 +16,32 @@ export default function ProjectDetail() {
   if (idx === -1) return <Navigate to={PATHS.projects} replace />
 
   const p = projects[idx]
-  const prev = projects[(idx - 1 + projects.length) % projects.length]
-  const next = projects[(idx + 1) % projects.length]
-  const typeLabel = p.type === 'fm' ? 'Facility Management' : 'Installation'
+  const group = projects.filter((x) => x.type === p.type)
+  const gi = group.findIndex((x) => x.slug === p.slug)
+  const prev = group[(gi - 1 + group.length) % group.length]
+  const next = group[(gi + 1) % group.length]
+  const typeLabel = typeOf(p)
   const gallery = PROJECT_GALLERY[p.slug] || []
 
-  const facts = [
-    ['Location', p.place],
-    ['Date', p.date],
-    ['Sector', p.sector],
-    [p.type === 'fm' ? 'Engagement' : 'Contract type', p.contract || 'Multi-discipline MEPF'],
-  ]
+  const facts = (
+    p.type === 'selected'
+      ? [['Location', p.place], ['Sector', p.sector], ['Scope', p.disciplines]]
+      : [
+          ['Location', p.place],
+          ['Date', p.date],
+          ['Sector', p.sector],
+          [p.type === 'fm' ? 'Engagement' : 'Contract type', p.contract || 'Multi-discipline MEPF'],
+        ]
+  ).filter(([, v]) => v)
 
   return (
     <>
       <PageHero
-        eyebrow={`${projectNo(p)} · ${typeLabel}`}
+        eyebrow={p.type === 'selected' ? `Selected project · ${p.sector}` : `${projectNo(p)} · ${typeLabel}`}
         title={p.title}
-        text={`${p.place} · ${p.date}`}
+        text={projectMeta(p) || p.sector}
         image={`project-${p.slug}`}
-        crumbs={[['Projects', PATHS.projects], [projectNo(p)]]}
+        crumbs={[['Projects', PATHS.projects], [p.type === 'selected' ? p.title : projectNo(p)]]}
       />
 
       {/* fact bar */}
@@ -63,7 +69,7 @@ export default function ProjectDetail() {
             <span className="mt-4 block h-1 w-20 rounded bg-gold" />
             <p className="mt-6 text-lg leading-relaxed text-charcoal/75">{p.overview}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <span className="rounded-full bg-gold-50 px-4 py-1.5 text-sm font-semibold text-gold-700">{p.state}</span>
+              {(p.state || p.place) && <span className="rounded-full bg-gold-50 px-4 py-1.5 text-sm font-semibold text-gold-700">{p.state || p.place}</span>}
               <span className="rounded-full bg-gold-50 px-4 py-1.5 text-sm font-semibold text-gold-700">{typeLabel}</span>
               <span className="rounded-full bg-gold-50 px-4 py-1.5 text-sm font-semibold text-gold-700">{p.sector}</span>
             </div>
@@ -128,7 +134,7 @@ export default function ProjectDetail() {
               <span>
                 <span className="block font-display text-[11px] font-bold uppercase tracking-widest text-gold-300 group-hover:text-white">{label}</span>
                 <span className="mt-1 block font-display font-bold leading-snug">{t.title}</span>
-                <span className="text-xs text-white/60 group-hover:text-white/80">{t.state} · {t.date}</span>
+                <span className="text-xs text-white/60 group-hover:text-white/80">{projectMeta(t)}</span>
               </span>
             </Link>
           ))}
