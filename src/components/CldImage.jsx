@@ -3,8 +3,6 @@ import { resolveImage } from '../lib/cloudinary'
 import { IMAGES } from '../data/images'
 import ArrowMark from './ArrowMark'
 
-// <CldImage name="hero1" /> looks up IMAGES.hero1 and loads it from Cloudinary.
-// Until the cloud name is set (or if an image fails) a branded gold placeholder is shown.
 export default function CldImage({
   name,
   id,

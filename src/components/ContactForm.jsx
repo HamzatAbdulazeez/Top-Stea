@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import { company } from '../data/site'
 
-// Where the form goes. Set VITE_FORM_ENDPOINT in .env to a Formspree / Getform / your own API URL.
-// Without it the form opens WhatsApp with the message ready to send, so no enquiry is ever lost.
+
 const ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT
 
 const field =
