@@ -100,25 +100,6 @@ export const extraServices = [
     ],
   },
   {
-    slug: 'edge-green-building',
-    title: 'Edge Green Building Certification',
-    icon: 'check',
-    image: 'edge',
-    short: 'Installation support for projects targeting resource-efficient, certified green buildings.',
-    intro:
-      'We support project teams that are targeting green building certification by installing efficient mechanical, electrical and plumbing systems and providing the records that certification reviews ask for.',
-    groups: [
-      {
-        title: 'Efficient Systems',
-        items: ['Energy-efficient air-conditioning and ventilation', 'Efficient lighting and power distribution', 'Water-saving plumbing fixtures and fittings'],
-      },
-      {
-        title: 'Documentation Support',
-        items: ['Equipment data and installation records', 'Testing and commissioning reports', 'Coordination with the project certifier'],
-      },
-    ],
-  },
-  {
     slug: 'anti-corrosion-protection',
     title: 'Anti-Corrosion Protection',
     icon: 'check',

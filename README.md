@@ -25,7 +25,7 @@ gold `#B88F50`, charcoal `#373435` (see `tailwind.config.js`).
 - Social links in `company.socials` (`src/data/site.js`) are placeholders until confirmed.
 
 ## Services menu
-Services -> **MEP Installations** (15 services) and **Maintenance** (11 services).
+Services -> **MEP Installations** (14 services) and **Maintenance** (11 services).
 
 ## Projects
 `src/data/projects.js` holds all 44 projects (installation, facility management, selected). Photos: `PROJECT_IMAGES` and `PROJECT_GALLERY` in `src/data/images.js`. Pages: `/projects`, `/projects/:slug`.

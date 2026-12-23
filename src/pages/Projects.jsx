@@ -21,8 +21,8 @@ export default function Projects() {
       <PageHero
         eyebrow="Project portfolio"
         title="Proven MEPF projects, delivered across the region"
-        text="Fifteen installation projects and five facility management contracts across seven Nigerian states, plus twenty-four selected projects from our company profile."
-        image="construction"
+        text="Portfolio of successfully executed installation projects and facility management contracts across various states in Nigeria."
+        image="projectsHero"
         crumbs={[['Projects']]}
       />
 
